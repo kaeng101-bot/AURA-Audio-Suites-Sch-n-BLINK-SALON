@@ -1,0 +1,6 @@
+{
+  "name": "Salon Ambient Soundscape Player",
+  "description": "A relaxing ambient music player and customizable soundscape mixer designed to create a comfortable, serene atmosphere in hair salons.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
